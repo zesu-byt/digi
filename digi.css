@@ -64,8 +64,9 @@ body {
     background-color: white;
 }
 
-.maki {
-
+.items img{
+    display: flex;
+    flex-direction: row;
 }
 
 

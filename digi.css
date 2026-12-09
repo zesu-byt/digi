@@ -1,7 +1,7 @@
 @import url('https:fonts.cdnfonts.com/css/japanese-3017');
 
 body {
-    background-color: rgb(255, 255, 255);
+    background-color: rgb(0, 0, 0);
     color:rgb(1, 1, 2);
 }
 
@@ -71,3 +71,57 @@ body {
 
 
 
+
+
+
+
+
+.california {
+    display: flex; 
+    flex-direction: row;
+
+}
+
+
+
+
+.cali {
+    color: white;
+    font-size: 45px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+
+
+}
+
+
+.items {
+    display: flex;
+    flex-direction: column;
+    align-items: space-between;
+}
+
+.maki {
+    display: flex; 
+    flex-direction: row;
+}
+
+
+
+.temaki {
+    display: flex; 
+    flex-direction: row;
+    
+}
+
+
+.salmon-nigiri {
+    display: flex; 
+    flex-direction: row;
+
+}
+
+
+.gunkan {
+    display: flex; 
+    flex-direction: row;
+}

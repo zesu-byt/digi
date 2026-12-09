@@ -64,14 +64,6 @@ body {
     background-color: white;
 }
 
-.items img{
-    display: flex;
-    flex-direction: row;
-}
-
-
-
-
 
 
 
@@ -89,12 +81,15 @@ body {
 .cali {
     color: white;
     font-size: 45px;
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    
 
 
 }
-
-
 .items {
     display: flex;
     flex-direction: column;
@@ -126,3 +121,6 @@ body {
     display: flex; 
     flex-direction: row;
 }
+
+
+
